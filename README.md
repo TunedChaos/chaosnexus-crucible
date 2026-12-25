@@ -1,4 +1,4 @@
-# chaosnexus-crucible/README.md
+<img src="./assets/banner.png" alt="ChaosNexus Crucible Banner" />
 
 # ChaosNexus Crucible
 
